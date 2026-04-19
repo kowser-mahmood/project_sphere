@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Ayesha Rahman",
+    "designation": "UI/UX Designer",
+    "location": "Dhaka, BD",
+    "mutual": 12,
+    "skills": ["Figma", "CSS", "React"],
+    "bio": "Creating intuitive interfaces that delight users every single day.",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "online": true
+  },
+  {
+    "id": 2,
+    "name": "Tanvir Ahmed",
+    "designation": "Backend Engineer",
+    "location": "Chittagong, BD",
+    "mutual": 5,
+    "skills": ["Node.js", "Go", "PostgreSQL"],
+    "bio": "Building robust APIs and distributed systems at scale.",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "online": false
+  },
+  {
+    "id": 3,
+    "name": "Sadia Islam",
+    "designation": "Product Manager",
+    "location": "Sylhet, BD",
+    "mutual": 8,
+    "skills": ["Agile", "Jira", "Analytics"],
+    "bio": "Turning bold ideas into products people genuinely love.",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "online": true
+  },
+  {
+    "id": 4,
+    "name": "Rahim Chowdhury",
+    "designation": "DevOps Engineer",
+    "location": "Rajshahi, BD",
+    "mutual": 3,
+    "skills": ["Docker", "K8s", "AWS"],
+    "bio": "Automating everything that can possibly be automated.",
+    "avatar": "https://i.pravatar.cc/150?img=7",
+    "online": false
+  },
+  {
+    "id": 5,
+    "name": "Nusrat Jahan",
+    "designation": "Data Scientist",
+    "location": "Dhaka, BD",
+    "mutual": 14,
+    "skills": ["Python", "PyTorch", "SQL"],
+    "bio": "Finding stories hidden inside numbers and datasets.",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "online": true
+  },
+  {
+    "id": 6,
+    "name": "Farhan Hossain",
+    "designation": "Mobile Developer",
+    "location": "Khulna, BD",
+    "mutual": 2,
+    "skills": ["Flutter", "Swift", "Kotlin"],
+    "bio": "Crafting smooth and delightful mobile experiences.",
+    "avatar": "https://i.pravatar.cc/150?img=11",
+    "online": false
+  },
+  {
+    "id": 7,
+    "name": "Mithila Das",
+    "designation": "Frontend Developer",
+    "location": "Dhaka, BD",
+    "mutual": 7,
+    "skills": ["React", "TypeScript", "CSS"],
+    "bio": "Pixel-perfect UIs are my happy place.",
+    "avatar": "https://i.pravatar.cc/150?img=13",
+    "online": true
+  },
+  {
+    "id": 8,
+    "name": "Sabbir Hasan",
+    "designation": "Cybersecurity Analyst",
+    "location": "Dhaka, BD",
+    "mutual": 9,
+    "skills": ["Pentesting", "SIEM", "Python"],
+    "bio": "Keeping systems safe one patch at a time.",
+    "avatar": "https://i.pravatar.cc/150?img=15",
+    "online": false
+  },
+  {
+    "id": 9,
+    "name": "Lamia Sultana",
+    "designation": "Cloud Architect",
+    "location": "Dhaka, BD",
+    "mutual": 6,
+    "skills": ["AWS", "Terraform", "GCP"],
+    "bio": "Designing scalable cloud-native solutions for the future.",
+    "avatar": "https://i.pravatar.cc/150?img=17",
+    "online": true
+  },
+  {
+    "id": 10,
+    "name": "Imran Khan",
+    "designation": "ML Engineer",
+    "location": "Dhaka, BD",
+    "mutual": 11,
+    "skills": ["TensorFlow", "Python", "MLOps"],
+    "bio": "Bridging the gap between research and production ML.",
+    "avatar": "https://i.pravatar.cc/150?img=19",
+    "online": false
+  },
+  {
+    "id": 11,
+    "name": "Puja Biswas",
+    "designation": "QA Engineer",
+    "location": "Barisal, BD",
+    "mutual": 4,
+    "skills": ["Selenium", "Jest", "Cypress"],
+    "bio": "Quality is never an accident — it's always intentional.",
+    "avatar": "https://i.pravatar.cc/150?img=21",
+    "online": false
+  },
+  {
+    "id": 12,
+    "name": "Rashed Mahmud",
+    "designation": "Blockchain Developer",
+    "location": "Dhaka, BD",
+    "mutual": 1,
+    "skills": ["Solidity", "Web3", "Rust"],
+    "bio": "Building the decentralised future one block at a time.",
+    "avatar": "https://i.pravatar.cc/150?img=23",
+    "online": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "name": "Niloy Hasan Nahid",
+  "role": "Full-Stack Developer",
+  "university": "Uttara University",
+  "location": "Dhaka, Bangladesh",
+  "joinedDate": "Jan 2024",
+  "bio": "Passionate full-stack developer building scalable web apps. Open-source enthusiast, coffee-driven coder, and occasional design nerd. Available for freelance work.",
+  "phone": "+88 0373467950",
+  "email": "niloy@example.com",
+  "address": "Dhaka, Bangladesh",
+  "website": "https://niloy.dev",
+  "github": "https://github.com/niloy",
+  "twitter": "https://twitter.com/niloy",
+  "linkedin": "https://linkedin.com/in/niloy",
+  "instagram": "https://instagram.com/niloy",
+  "avatar": "/profile.png",
+  "skills": ["React", "Node.js", "Python", "Java", "TypeScript", "Next.js"],
+  "stats": [
+    { "label": "Projects",    "value": "24"   },
+    { "label": "Connections", "value": "138"  },
+    { "label": "Stars",       "value": "2.1k" }
+  ]
+}

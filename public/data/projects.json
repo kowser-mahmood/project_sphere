@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "label": "Project 01",
+    "name": "Hospital Management System",
+    "description": "A comprehensive digital platform to manage hospital operations, patient records, scheduling, and billing in one unified system.",
+    "tags": ["HTML", "CSS", "PHP"],
+    "category": "workspace",
+    "progress": 72,
+    "status": "In Progress",
+    "priority": "High",
+    "lastEdited": "2 hours ago",
+    "dueDate": "Apr 15, 2026",
+    "teamMembers": [
+      { "id": 1, "name": "Alice", "avatar": "A", "color": "#3b82f6" },
+      { "id": 2, "name": "Bob", "avatar": "B", "color": "#8b5cf6" },
+      { "id": 3, "name": "Carol", "avatar": "C", "color": "#ec4899" }
+    ],
+    "totalTasks": 24,
+    "completedTasks": 17,
+    "isFavorite": true,
+    "logo": null,
+    "bgGradient": "from-blue-500 to-cyan-400"
+  },
+  {
+    "id": 2,
+    "label": "Project 02",
+    "name": "E-Commerce Platform",
+    "description": "Modern online shopping platform with AI-powered recommendations, real-time inventory, and seamless checkout experience.",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "category": "personal",
+    "progress": 45,
+    "status": "In Progress",
+    "priority": "Medium",
+    "lastEdited": "Yesterday",
+    "dueDate": "May 20, 2026",
+    "teamMembers": [
+      { "id": 1, "name": "Dave", "avatar": "D", "color": "#f59e0b" },
+      { "id": 2, "name": "Eve", "avatar": "E", "color": "#10b981" }
+    ],
+    "totalTasks": 38,
+    "completedTasks": 17,
+    "isFavorite": false,
+    "logo": null,
+    "bgGradient": "from-violet-500 to-purple-400"
+  },
+  {
+    "id": 3,
+    "label": "Project 03",
+    "name": "University Portal",
+    "description": "Student and faculty portal for course enrollment, grade tracking, library access, and campus announcements.",
+    "tags": ["Vue.js", "Laravel", "MySQL"],
+    "category": "collaborate",
+    "progress": 88,
+    "status": "Review",
+    "priority": "High",
+    "lastEdited": "3 days ago",
+    "dueDate": "Mar 30, 2026",
+    "teamMembers": [
+      { "id": 1, "name": "Frank", "avatar": "F", "color": "#ef4444" },
+      { "id": 2, "name": "Grace", "avatar": "G", "color": "#3b82f6" },
+      { "id": 3, "name": "Hank", "avatar": "H", "color": "#8b5cf6" },
+      { "id": 4, "name": "Ivy", "avatar": "I", "color": "#f59e0b" }
+    ],
+    "totalTasks": 52,
+    "completedTasks": 46,
+    "isFavorite": true,
+    "logo": null,
+    "bgGradient": "from-emerald-500 to-teal-400"
+  },
+  {
+    "id": 4,
+    "label": "Project 04",
+    "name": "Inventory Tracker",
+    "description": "Real-time inventory management system with barcode scanning, stock alerts, supplier management, and analytics dashboard.",
+    "tags": ["Python", "Django", "PostgreSQL"],
+    "category": "workspace",
+    "progress": 30,
+    "status": "Planning",
+    "priority": "Low",
+    "lastEdited": "1 week ago",
+    "dueDate": "Jun 10, 2026",
+    "teamMembers": [
+      { "id": 1, "name": "Jake", "avatar": "J", "color": "#ec4899" }
+    ],
+    "totalTasks": 18,
+    "completedTasks": 5,
+    "isFavorite": false,
+    "logo": null,
+    "bgGradient": "from-orange-500 to-amber-400"
+  },
+  {
+    "id": 5,
+    "label": "Project 05",
+    "name": "Social Media Dashboard",
+    "description": "Centralized dashboard to monitor, schedule, and analyze social media campaigns across multiple platforms with AI insights.",
+    "tags": ["Next.js", "TypeScript", "Redis"],
+    "category": "personal",
+    "progress": 60,
+    "status": "In Progress",
+    "priority": "Medium",
+    "lastEdited": "5 days ago",
+    "dueDate": "Apr 28, 2026",
+    "teamMembers": [
+      { "id": 1, "name": "Lily", "avatar": "L", "color": "#3b82f6" },
+      { "id": 2, "name": "Mike", "avatar": "M", "color": "#10b981" },
+      { "id": 3, "name": "Nina", "avatar": "N", "color": "#f59e0b" }
+    ],
+    "totalTasks": 31,
+    "completedTasks": 19,
+    "isFavorite": true,
+    "logo": null,
+    "bgGradient": "from-pink-500 to-rose-400"
+  },
+  {
+    "id": 6,
+    "label": "Project 06",
+    "name": "Finance Tracker App",
+    "description": "Personal and business finance tracker with expense categorization, budget planning, tax reports, and investment portfolio management.",
+    "tags": ["Flutter", "Dart", "Firebase"],
+    "category": "collaborate",
+    "progress": 95,
+    "status": "Completed",
+    "priority": "High",
+    "lastEdited": "Just now",
+    "dueDate": "Mar 18, 2026",
+    "teamMembers": [
+      { "id": 1, "name": "Oscar", "avatar": "O", "color": "#8b5cf6" },
+      { "id": 2, "name": "Pam", "avatar": "P", "color": "#ec4899" }
+    ],
+    "totalTasks": 44,
+    "completedTasks": 42,
+    "isFavorite": false,
+    "logo": null,
+    "bgGradient": "from-sky-500 to-blue-400"
+  }
+]

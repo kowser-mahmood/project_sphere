@@ -1,0 +1,112 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "James Cooper",
+      "company": "Microsoft",
+      "phoneNumber": "(201) 555-0166",
+      "email": "james@microsoft.com",
+      "country": "United States",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Floyd Miles",
+      "company": "Yahoo",
+      "phoneNumber": "(201) 555-0100",
+      "email": "floyd@yahoo.com",
+      "country": "Kiribati",
+      "status": "Inactive"
+    },
+    {
+      "id": 3,
+      "name": "Ronald Richards",
+      "company": "Adobe",
+      "phoneNumber": "(302) 555-0107",
+      "email": "ronald@adobe.com",
+      "country": "Israel",
+      "status": "Inactive"
+    },
+    {
+      "id": 4,
+      "name": "Marvin McKinney",
+      "company": "Tesla",
+      "phoneNumber": "(302) 555-0108",
+      "email": "marvin@tesla.com",
+      "country": "Iran",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Jerome Bell",
+      "company": "Google",
+      "phoneNumber": "(201) 555-0120",
+      "email": "jerome@google.com",
+      "country": "Mauritius",
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Kathryn Murphy",
+      "company": "Microsoft",
+      "phoneNumber": "(406) 555-0120",
+      "email": "kathryn@microsoft.com",
+      "country": "Curacao",
+      "status": "Active"
+    },
+    {
+      "id": 7,
+      "name": "Jacob Jones",
+      "company": "Yahoo",
+      "phoneNumber": "(201) 555-0112",
+      "email": "jacob@yahoo.com",
+      "country": "Brazil",
+      "status": "Active"
+    },
+    {
+      "id": 8,
+      "name": "Kristin Watson",
+      "company": "Facebook",
+      "phoneNumber": "(704) 555-0127",
+      "email": "kristin@facebook.com",
+      "country": "Åland Islands",
+      "status": "Blocked"
+    },
+    {
+      "id": 9,
+      "name": "Bessie Cooper",
+      "company": "Apple",
+      "phoneNumber": "(305) 555-0156",
+      "email": "bessie@apple.com",
+      "country": "United States",
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "name": "Leslie Alexander",
+      "company": "Amazon",
+      "phoneNumber": "(209) 555-0104",
+      "email": "leslie@amazon.com",
+      "country": "Canada",
+      "status": "Active"
+    },
+    {
+      "id": 11,
+      "name": "Jenny Wilson",
+      "company": "Netflix",
+      "phoneNumber": "(305) 555-0151",
+      "email": "jenny@netflix.com",
+      "country": "Australia",
+      "status": "Inactive"
+    },
+    {
+      "id": 12,
+      "name": "Albert Flores",
+      "company": "Instagram",
+      "phoneNumber": "(415) 555-0132",
+      "email": "albert@instagram.com",
+      "country": "United Kingdom",
+      "status": "Active"
+    }
+  ]
+}
